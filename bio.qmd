@@ -17,8 +17,8 @@ My research fields are industrial organization and applied microeconomics, with 
 :::
 
 ::: {.hero-actions}
-[CV · English →](files/english_CV.pdf){.btn-site .btn-primary-site}
-[CV · Español](files/spanish_CV.pdf){.btn-site .btn-secondary-site}
+[Academic CV · English](files/CV_en_academic.pdf){.btn-site .btn-primary-site}
+[Academic CV · Español](files/CV_es_academico.pdf){.btn-site .btn-secondary-site}
 :::
 :::
 

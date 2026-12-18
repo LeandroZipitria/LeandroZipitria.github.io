@@ -17,6 +17,8 @@ More than twenty years of applied work in competition policy, economic regulatio
 :::
 
 ::: {.hero-actions}
+[Executive CV · English](files/CV_en_executive.pdf){.btn-site .btn-primary-site}
+[Executive CV · Español](files/CV_es_ejecutivo.pdf){.btn-site .btn-secondary-site}
 [Professional disclosure →](files/lista_consultorias.pdf){.btn-site .btn-primary-site}
 [Contact](contact.html){.btn-site .btn-secondary-site}
 :::

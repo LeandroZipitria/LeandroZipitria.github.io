@@ -26,7 +26,8 @@ Applied work in competition policy, economic regulation, and market analysis.
 
 ::: {.eh-inline-links}
 [Research](research.html)
-[CV](files/english_CV.pdf)
+[CV · English](files/CV_en_academic.pdf)
+[CV · Español](files/CV_es_academico.pdf)
 [Google Scholar](https://scholar.google.com/citations?user=UVdbgDwAAAAJ)
 [Professional](professional.html)
 :::
