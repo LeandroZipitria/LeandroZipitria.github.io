@@ -21,8 +21,6 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 
 ::: anchor-row
-[Selected research](#selected)\
-[Selected book](#selected-book)\
 [Published papers](#published)\
 [Current projects](#current-projects)\
 [Working papers](#working-papers)\
@@ -32,73 +30,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::::::
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: page-content
-::::::::::::: {#selected .list-section .no-rule-top}
-## Selected research
-
-:::::::::::: {.card-grid .research-feature-grid}
-::::: paper-card
-::: card-label
-Journal of Industry, Competition and Trade · 2026
-:::
-
-### The Border Effect on Prices: The Role of Local Product Availability {.paper-title}
-
-Fernando Borraz and Leandro Zipitría.
-
-::: card-links
-[Published article →](https://link.springer.com/article/10.1007/s10842-026-00466-z) [Working paper](files/Disentangling_Border_2026.pdf)
-:::
-:::::
-
-::::: {.paper-card .featured-clean}
-::: card-label
-AEJ: Economic Policy · 2024
-:::
-
-### Local Retail Prices, Product Varieties and Neighborhood Change {.paper-title}
-
-Fernando Borraz, Felipe Carozzi, Nicolás González-Pampillón, and Leandro Zipitría.
-
-::: card-links
-[Published article →](https://www.aeaweb.org/articles?id=10.1257/pol.20210817&&from=f) [Working paper](files/Borraz_AEJP_2021_R1.pdf)
-:::
-:::::
-
-::::: paper-card
-::: card-label
-International Economics · 2022
-:::
-
-### Varieties as a Source of Law of One Price Deviation {.paper-title}
-
-Fernando Borraz and Leandro Zipitría.
-
-::: card-links
-[Published article →](https://www.sciencedirect.com/science/article/abs/pii/S2110701722000543) [Working paper](files/LOP%20Version%202021_12_11.pdf)
-:::
-:::::
-::::::::::::
-:::::::::::::
-
-:::::: {#selected-book .list-section .soft-section}
-## Selected book
-
-::::: book-feature-card
-::: card-label
-Economic regulation · 2016
-:::
-
-### Regulación económica para economías en desarrollo
-
-Rosario Domingo, Jorge Ponce, and Leandro Zipitría. Universidad de la República.
-
-::: card-links
-[Web edition →](libro-regulacion/) [PDF](libro-regulacion/Regulacion.pdf) [GitHub](https://github.com/LeandroZipitria/libro-regulacion)
-:::
-:::::
-::::::
-
-:::::::::::::::::::::::::::::::::: {#published .list-section}
+:::::::::::::::::::::::::::::::::: {#published .list-section .no-rule-top}
 ## Published papers
 
 ::::::::::::::::::::::::::::::::: research-list
@@ -208,13 +140,25 @@ Rosario Domingo, Jorge Ponce, and Leandro Zipitría. Universidad de la Repúblic
 ## Current projects
 
 ::::::::::::::::::::: research-list
+
 ::::: research-entry
 ::: research-year
 2026
 :::
 
 ::: research-copy
-**Brum, Matías, Iael Klazcko, and Leandro Zipitría.** [Income and Retail Prices within a City: Evidence on Product Composition and Market Segmentation](files/Income%20and%20Retail%20Prices%20within%20a%20City.pdf). [Code](https://github.com/LeandroZipitria/income_prices). (Under revision)
+**Iael Klaczko and Leandro Zipitría.** The Spatial Transformation of Montevideo: 1963–2025. [Presentation](files/transformacion_espacial_montevideo.pdf).
+:::
+:::::
+
+
+::::: research-entry
+::: research-year
+2026
+:::
+
+::: research-copy
+**Iael Klaczko and Leandro Zipitría.** Neighborhood Income, Competition, and Retail Prices. [Presentation](files/Neighborhood_Income_Competition_and_Retail_Prices.pdf).
 :::
 :::::
 
@@ -224,7 +168,7 @@ Rosario Domingo, Jorge Ponce, and Leandro Zipitría. Universidad de la Repúblic
 :::
 
 ::: research-copy
-**Borraz, Fernando and Leandro Zipitría.** [The Long-Run Dynamics of Relative Price Dispersion](files/relative_dispersion.pdf). [Codes](https://github.com/LeandroZipitria/relative-price-dispersion).
+**Borraz, Fernando and Leandro Zipitría.** [The Long-Run Dynamics of Relative Price Dispersion](files/relative_dispersion.pdf). [Codes](https://github.com/LeandroZipitria/relative-price-dispersion). (Under review)
 :::
 :::::
 
@@ -254,7 +198,7 @@ Rosario Domingo, Jorge Ponce, and Leandro Zipitría. Universidad de la Repúblic
 :::
 
 ::: research-copy
-**Borraz, Fernando, Nicolás González-Pampillón and Leandro Zipitría.** Police Presence and Retail Market Outcomes.
+**Borraz, Fernando, Nicolás González-Pampillón and Leandro Zipitría.** [Police Presence and Retail Market Outcomes](https://www.econstor.eu/bitstream/10419/345207/1/GLO-DP-1877.pdf). (Submitted)
 :::
 :::::
 
