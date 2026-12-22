@@ -29,7 +29,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 :::::::
 
-::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: page-content
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: page-content
 :::::::::::::::::::::::::::::::::: {#published .list-section .no-rule-top}
 ## Published papers
 
@@ -136,11 +136,10 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::::::::::::::::::::::::::::::::
 ::::::::::::::::::::::::::::::::::
 
-:::::::::::::::::::::: {#current-projects .list-section .soft-section}
+::::::::::::::::::::::::: {#current-projects .list-section .soft-section}
 ## Current projects
 
-::::::::::::::::::::: research-list
-
+:::::::::::::::::::::::: research-list
 ::::: research-entry
 ::: research-year
 2026
@@ -150,7 +149,6 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 **Iael Klaczko and Leandro Zipitría.** The Spatial Transformation of Montevideo: 1963–2025. [Presentation](files/transformacion_espacial_montevideo.pdf).
 :::
 :::::
-
 
 ::::: research-entry
 ::: research-year
@@ -178,7 +176,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 
 ::: research-copy
-**Acerenza, Santiago, Bruno Engel, Néstor Gandelman and Leandro Zipitría.** [From Slaughterhouses to Consumers: Pass-Through of Uruguay’s VAT Cut on the Meat Market](files/Tax_Incidence_DiD.pdf). (Under revision)
+**Acerenza, Santiago, Bruno Engel, Néstor Gandelman and Leandro Zipitría.** [From Slaughterhouses to Consumers: Pass-Through of Uruguay’s VAT Cut on the Meat Market](files/Tax_Incidence_DiD.pdf). (New version)
 :::
 :::::
 
@@ -211,8 +209,8 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 **Acerenza, Santiago, Fernando Borraz and Leandro Zipitría.** Border Effects with Local Products: Competition, Bias, and Partial Identification.
 :::
 :::::
-:::::::::::::::::::::
-::::::::::::::::::::::
+::::::::::::::::::::::::
+:::::::::::::::::::::::::
 
 :::::::::::::::::::::: {#working-papers .list-section}
 ## Working papers and earlier versions
@@ -381,4 +379,4 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::::
 :::::::::
 ::::::::::
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
