@@ -29,7 +29,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 :::::::
 
-::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: page-content
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: page-content
 :::::::::::::::::::::::::::::::::: {#published .list-section .no-rule-top}
 ## Published papers
 
@@ -136,10 +136,10 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::::::::::::::::::::::::::::::::
 ::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::: {#current-projects .list-section .soft-section}
+:::::::::::::::::::::::: {#current-projects .list-section .soft-section}
 ## Current projects
 
-:::::::::::::::::::::::: research-list
+::::::::::::::::::::::: research-list
 ::::: research-entry
 ::: research-year
 2026
@@ -166,7 +166,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 
 ::: research-copy
-**Borraz, Fernando and Leandro Zipitría.** [The Long-Run Dynamics of Relative Price Dispersion](files/relative_dispersion.pdf). [Codes](https://github.com/LeandroZipitria/relative-price-dispersion). (Under review)
+**Borraz, Fernando and Leandro Zipitría.** [The Long-Run Dynamics of Relative Price Dispersion](files/relative_dispersion.pdf). [Codes](https://github.com/LeandroZipitria/relative-price-dispersion). (Submitted)
 :::
 :::::
 
@@ -176,21 +176,11 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 
 ::: research-copy
-**Acerenza, Santiago, Bruno Engel, Néstor Gandelman and Leandro Zipitría.** [From Slaughterhouses to Consumers: Pass-Through of Uruguay’s VAT Cut on the Meat Market](files/Tax_Incidence_DiD.pdf). (New version)
+**Acerenza, Santiago, Bruno Engel, Néstor Gandelman and Leandro Zipitría.** [From Slaughterhouses to Consumers: Pass-Through of Uruguay’s VAT Cut on the Meat Market](files/Tax_Incidence_DiD.pdf). (Submitted)
 :::
 :::::
 
-::::: research-entry
-::: research-year
-2026
-:::
-
-::: research-copy
-**Acerenza, Santiago, Sebastián Fleitas, Néstor Gandelman and Leandro Zipitría.** Heterogeneity in Consumer Climate Adaptation: Evidence from a Water Scarcity Crisis.
-:::
-:::::
-
-::::: research-entry
+::::::: research-entry
 ::: research-year
 2026
 :::
@@ -198,7 +188,15 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 ::: research-copy
 **Borraz, Fernando, Nicolás González-Pampillón and Leandro Zipitría.** [Police Presence and Retail Market Outcomes](https://www.econstor.eu/bitstream/10419/345207/1/GLO-DP-1877.pdf). (Submitted)
 :::
-:::::
+
+::: research-year
+2026
+:::
+
+::: research-copy
+**Acerenza, Santiago, Sebastián Fleitas, Néstor Gandelman and Leandro Zipitría.** Heterogeneity in Consumer Climate Adaptation: Evidence from a Water Scarcity Crisis.
+:::
+:::::::
 
 ::::: research-entry
 ::: research-year
@@ -209,8 +207,8 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 **Acerenza, Santiago, Fernando Borraz and Leandro Zipitría.** Border Effects with Local Products: Competition, Bias, and Partial Identification.
 :::
 :::::
+:::::::::::::::::::::::
 ::::::::::::::::::::::::
-:::::::::::::::::::::::::
 
 :::::::::::::::::::::: {#working-papers .list-section}
 ## Working papers and earlier versions
@@ -379,4 +377,4 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::::
 :::::::::
 ::::::::::
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
