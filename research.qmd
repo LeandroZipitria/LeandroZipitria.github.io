@@ -188,7 +188,9 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 ::: research-copy
 **Borraz, Fernando, Nicolás González-Pampillón and Leandro Zipitría.** [Police Presence and Retail Market Outcomes](https://www.econstor.eu/bitstream/10419/345207/1/GLO-DP-1877.pdf). (Submitted)
 :::
+:::::
 
+::::::: research-entry
 ::: research-year
 2026
 :::
