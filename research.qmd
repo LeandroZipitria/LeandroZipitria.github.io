@@ -137,7 +137,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 ::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::: {#current-projects .list-section .soft-section}
-## Current projects
+## Current projects {#current-projects}
 
 ::::::::::::::::::::::: research-list
 ::::: research-entry
@@ -146,7 +146,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 
 ::: research-copy
-**Iael Klaczko and Leandro Zipitría.** The Spatial Transformation of Montevideo: 1963–2025. [Presentation](files/transformacion_espacial_montevideo.pdf).
+**Iael Klaczko and Leandro Zipitría.** [People move, neighbourhoods stay: sixty years of residential mobility and neighbourhood persistence in Montevideo](files/people_move.pdf).
 :::
 :::::
 
@@ -156,7 +156,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::
 
 ::: research-copy
-**Iael Klaczko and Leandro Zipitría.** Neighborhood Income, Competition, and Retail Prices. [Presentation](files/Neighborhood_Income_Competition_and_Retail_Prices.pdf).
+**Iael Klaczko and Leandro Zipitría.** [Neighborhood Income, Competition, and Retail Prices](files/income_prices.pdf).  [Presentation](files/Neighborhood_Income_Competition_and_Retail_Prices.pdf).
 :::
 :::::
 
@@ -353,7 +353,7 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 :::::::::::::::::::::::::
 
 :::::::::: {#books .list-section}
-## Books
+## Books {#books}
 
 ::::::::: {.research-list .books-list}
 ::::: research-entry
