@@ -213,16 +213,16 @@ Research interests: retail pricing, price dispersion, regulation, and competitio
 ::::::::::::::::::::::::
 
 :::::::::::::::::::::: {#working-papers .list-section}
-## Working papers and earlier versions
+## Working papers
 
 ::::::::::::::::::::: research-list
 ::::: research-entry
 ::: research-year
-2024
+2026
 :::
 
 ::: research-copy
-**Borraz, Fernando and Leandro Zipitría.** [Assessing long run price convergence in retailing](https://www.econstor.eu/bitstream/10419/289780/1/GLO-DP-1424.pdf), GLO Discussion Paper Series 1424. [Code](https://github.com/LeandroZipitria/Convergence). New version: *Chain Pricing and Long-Run Retail Price Divergence*.
+**Borraz, Fernando and Leandro Zipitría.** [Chain Pricing and Long-Run Retail Price Divergence](https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Documentos%20de%20Trabajo/10.2026.pdf), BCU, Documento de Trabajo 10-2026.
 :::
 :::::
 
